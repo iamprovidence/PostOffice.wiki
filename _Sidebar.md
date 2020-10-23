@@ -13,4 +13,4 @@
 ## Explore
 
 * [Architecture](https://github.com/iamprovidence/PostOffice/wiki/Architecture)
-* [Actor UML diagram](https://github.com/iamprovidence/PostOffice/wiki/Actor-UML-diagram)
+* [Use case diagram](https://github.com/iamprovidence/PostOffice/wiki/Use-case-diagram)
