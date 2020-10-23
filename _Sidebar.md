@@ -1,6 +1,6 @@
 ## PostOffice
 
-* [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [Home](https://github.com/iamprovidence/PostOffice/wiki)
 
 ## Getting started
 
@@ -9,7 +9,6 @@
 ## Conventions
 
 * [Git convention](https://github.com/iamprovidence/PostOffice/wiki/Git-convention)
-
 
 ## Explore
 
