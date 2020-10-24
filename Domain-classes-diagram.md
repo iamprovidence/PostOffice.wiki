@@ -9,3 +9,5 @@ Order also produce a couple of **domain events**: _OrderCreated_, _OrderStatusCh
 There are other building blocks that inherit from **ValueObjectBase**. They don't have an identity and only serve for simplifying developing process by keeping models as close as possible to real world objects.
 
 ![Class diagram](https://raw.githubusercontent.com/iamprovidence/PostOffice/develop/docs/images/class-diagram.png)
+
+Full class diagram can be reviewed [here](https://github.com/iamprovidence/PostOffice/blob/develop/docs/images/class-diagram.png)
