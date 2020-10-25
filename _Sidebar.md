@@ -14,5 +14,7 @@
 
 * [Use case diagram](https://github.com/iamprovidence/PostOffice/wiki/Use-case-diagram)
 * [Architecture](https://github.com/iamprovidence/PostOffice/wiki/Architecture)
-* [Domain classes diagram](https://github.com/iamprovidence/PostOffice/wiki/Domain-classes-diagram)
 * [Deployment](https://github.com/iamprovidence/PostOffice/wiki/Deployment)
+* [Components](https://github.com/iamprovidence/PostOffice/wiki/Components-dependencies)
+* [Domain classes diagram](https://github.com/iamprovidence/PostOffice/wiki/Domain-classes-diagram)
+* [Entity relationship diagram](https://github.com/iamprovidence/PostOffice/wiki/ER-Diagrams)
