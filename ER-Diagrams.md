@@ -11,5 +11,6 @@ Aggregation state is build from domain events.
 <br>
 Integration events are used to maintain data consistency.
 <br>
+<br>
 <p align="center"><img src="https://raw.githubusercontent.com/iamprovidence/PostOffice/develop/docs/images/integration-event-er-diagram.png"/></p>
 <br>
