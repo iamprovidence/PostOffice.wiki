@@ -16,5 +16,6 @@
 * [Architecture](https://github.com/iamprovidence/PostOffice/wiki/Architecture)
 * [Deployment](https://github.com/iamprovidence/PostOffice/wiki/Deployment)
 * [Components](https://github.com/iamprovidence/PostOffice/wiki/Components-dependencies)
-* [Domain classes diagram](https://github.com/iamprovidence/PostOffice/wiki/Domain-classes-diagram)
 * [Entity relationship diagram](https://github.com/iamprovidence/PostOffice/wiki/ER-Diagrams)
+* [Domain classes diagram](https://github.com/iamprovidence/PostOffice/wiki/Domain-classes-diagram)
+* [Code flow](https://github.com/iamprovidence/PostOffice/wiki/Code-flow)
