@@ -1,7 +1,9 @@
 
-# Functional Requirements
+# Overview
 
-### The Employee Functional Requirements
+This page contains all functional requirements of this project. They describe how our system should work and behave, so these requirements are very important and must be implemented in full.
+
+## The Employee Functional Requirements
 
 | No. | Functional Requirement Description |
 | ------ | ------ |
@@ -23,7 +25,7 @@
 | 16 | The employee shall be able to edit current order location (city and street) to new one. |
 | 17 | The employee shall be able to cancel order. |
 
-### The Client Functional Requirements
+## The Client Functional Requirements
 
 | No. | Functional Requirement Description |
 | ------ | ------ |
