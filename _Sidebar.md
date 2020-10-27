@@ -13,7 +13,7 @@
 ## Explore
 
 * [Functional requirements](https://github.com/iamprovidence/PostOffice/wiki/Functional-requirements)
-* [Non-Functional Requirements](https://github.com/iamprovidence/PostOffice/wiki/Non-Functional-Requirements)
+* [Non-functional requirements](https://github.com/iamprovidence/PostOffice/wiki/Non-functional-requirements)
 * [Use case diagram](https://github.com/iamprovidence/PostOffice/wiki/Use-case-diagram)
 * [Architecture](https://github.com/iamprovidence/PostOffice/wiki/Architecture)
 * [Deployment](https://github.com/iamprovidence/PostOffice/wiki/Deployment)
