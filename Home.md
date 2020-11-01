@@ -1,7 +1,5 @@
 # Welcome to the PostOffice wiki!
 
-## Overview
-
 This project is online implementation of post office.
 
 It will be very useful for office employees and for clients. Why? Okay, the employees can easily manage orders and change their location progress, so clients can check this information by TTN order number and be aware of order status.
