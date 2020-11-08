@@ -6,6 +6,11 @@ It will be very useful for office employees and for clients. Why? Okay, the empl
 
 The system also notifies clients by sms with TTN number when order was created, so clients always have information about order and their are no needs to communicate with employees out of the system (by phone or some other way).
 
+
+<p align="center">
+    <img alt="Module dependencies" src="https://raw.githubusercontent.com/iamprovidence/PostOffice/develop/docs/images/data-model-diagram.png" />
+</p>
+
 ## Navigation
 
 You'll find here a lot of information on project architecture.
