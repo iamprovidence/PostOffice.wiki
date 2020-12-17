@@ -2,7 +2,7 @@ This page contains a brief setup description for CI/CD pipelines.
 
 ## Build pipelines YAML definitions
 
-File `appveyor.yml` in repository root contains YAML instruction for build pipelines.
+In repository root you can find `appveyor.yml` file that contains YAML instruction for build pipelines.
 
 The build will be triggered if a new pull request is created. Any other change won't trigger the build. 
 
