@@ -21,3 +21,18 @@
 * [Entity relationship diagram](https://github.com/iamprovidence/PostOffice/wiki/ER-Diagrams)
 * [Domain classes diagram](https://github.com/iamprovidence/PostOffice/wiki/Domain-classes-diagram)
 * [Code flow](https://github.com/iamprovidence/PostOffice/wiki/Code-flow)
+
+## DevOps
+
+* Build pipelines
+
+## Deployment
+
+* Local
+* Azure
+
+## Monitoring
+
+* Logs
+* Using HealthChecks
+* Application Insights
