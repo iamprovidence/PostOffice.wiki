@@ -24,7 +24,7 @@
 
 ## DevOps
 
-* Build pipelines
+* [Build pipelines](https://github.com/iamprovidence/PostOffice/wiki/Build-pipelines)
 
 ## Deployment
 
