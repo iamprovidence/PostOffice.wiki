@@ -1,0 +1,1 @@
+Follow the steps below to configure App Insights as a logging service. It is included the instructions for setting up App Insights in case you decide to register PostOffice logs locally, or for instance in a production environment.
