@@ -29,7 +29,7 @@
 ## Deployment
 
 * Local
-* Azure
+* [Azure (in progress)](https://github.com/iamprovidence/PostOffice/wiki/Azure-deployment)
 
 ## Monitoring
 
