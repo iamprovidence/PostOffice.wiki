@@ -1,3 +1,5 @@
+## Overview
+
 ASP.NET Core 2.2 HealthChecks package is used in API of PostOffice.
 
 API project expose two endpoints (/health-ui and /health-json) to check the current application and all dependencies.
@@ -28,8 +30,9 @@ On the other hand  ```/health-json`` is used in **production** to verify all ser
 }
 ```
 
-# Implementing health checks in ASP.NET Core services
+## Implementing health checks in ASP.NET Core services
 
+HealthChecks is registered in ```Startup```.
 
 ```csharp
 public class Startup : IStartup
@@ -52,6 +55,7 @@ public class Startup : IStartup
 }
 ```
 
+HealthChecks configured for infrastructure dependencies like Redis and Mongo.
 
 ```csharp
 public static class HealthChecksConfiguration
@@ -106,6 +110,7 @@ public static class HealthChecksConfiguration
 				};
 
 				var responseJson = JsonConvert.SerializeObject(response, Formatting.Indented);
+
 				return context.Response.WriteAsync(responseJson);
 			}
 		});
@@ -121,6 +126,8 @@ public static class HealthChecksConfiguration
 }
 ```
 
+Even though for Mongo default HealthCheck is used, for Redis we implement our own which just check connection to server.
+
 ```csharp
 internal class RedisHealthCheck : IHealthCheck
 {
@@ -131,7 +138,7 @@ internal class RedisHealthCheck : IHealthCheck
 		_connectionMultiplexer = connectionMultiplexer;
 	}
 
-	public Task<HealthCheckResult> CheckHealthAsync(HealthCheckContext context, CancellationToken cancellationToken = default)
+	public Task<HealthCheckResult> CheckHealthAsync(HealthCheckContext context, CancellationToken cancellationToken)
 	{
 		try
 		{
