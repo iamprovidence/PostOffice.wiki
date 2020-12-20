@@ -62,6 +62,7 @@ public static class HealthChecksConfiguration
 {
 	public static void AddHealthChecks(this IServiceCollection services, IConfiguration configuration)
 	{
+		// add different health checks
 		services
 			.AddHealthChecks()
 			.AddCheck<RedisHealthCheck>(name: "Redis")
@@ -70,6 +71,7 @@ public static class HealthChecksConfiguration
 				name: "Mongo",
 				failureStatus: HealthStatus.Unhealthy);
 
+		// add healthchecks UI
 		services
 			.AddHealthChecksUI(opt =>
 			{
@@ -84,17 +86,19 @@ public static class HealthChecksConfiguration
 
 	public static void UseHealthChecks(this IApplicationBuilder app, IWebHostEnvironment environment)
 	{
-
+		// configure health checks UI endpoint
 		app.UseHealthChecks("/health-ui", new HealthCheckOptions
 		{
 			Predicate = (healthCheckRegistration) => true,
 			ResponseWriter = UIResponseWriter.WriteHealthCheckUIResponse,
 		});
 
+		// configure health checks json endpoint
 		app.UseHealthChecks("/health-json", new HealthCheckOptions
 		{
 			ResponseWriter = (context, report) =>
 			{
+				// write response for each dependency
 				context.Response.ContentType = "application/json";
 
 				var response = new HealthCheckResponse
@@ -115,6 +119,7 @@ public static class HealthChecksConfiguration
 			}
 		});
 
+		// use health check endpoint
 		app.UseHealthChecksUI(options =>
 		{
 			options.UIPath = "/health";
@@ -138,7 +143,7 @@ internal class RedisHealthCheck : IHealthCheck
 		_connectionMultiplexer = connectionMultiplexer;
 	}
 
-	public Task<HealthCheckResult> CheckHealthAsync(HealthCheckContext context, CancellationToken cancellationToken)
+	public Task<HealthCheckResult> CheckHealthAsync(HealthCheckContext context, CancellationToken token)
 	{
 		try
 		{
