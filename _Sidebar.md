@@ -35,4 +35,4 @@
 
 * Logs
 * Using HealthChecks
-* Application Insights
+* [Application Insights](https://github.com/iamprovidence/PostOffice/wiki/Application-Insights)
