@@ -7,19 +7,19 @@ Follow the steps below to configure App Insights as a logging service. It is inc
 * Select application insights
 
 <p align="center">
-    <img alt="Create application insights" src="https://raw.githubusercontent.com/iamprovidence/PostOffice/feature/application-insights/docs/images/application-insights-resource.png" />
+    <img alt="Create application insights" src="https://raw.githubusercontent.com/iamprovidence/PostOffice/develop/docs/images/application-insights-resource.png" />
 </p>
 
 * Fulfill required fields
 
 <p align="center">
-    <img alt="Application insights" src="https://raw.githubusercontent.com/iamprovidence/PostOffice/feature/application-insights/docs/images/create-application-insights.png" />
+    <img alt="Application insights" src="https://raw.githubusercontent.com/iamprovidence/PostOffice/develop/docs/images/create-application-insights.png" />
 </p>
 
 * Complete result should look like this
 
 <p align="center">
-    <img alt="Created application insights" src="https://github.com/iamprovidence/PostOffice/blob/feature/application-insights/docs/images/created-application-insights.png" />
+    <img alt="Created application insights" src="https://github.com/iamprovidence/PostOffice/blob/develop/docs/images/created-application-insights.png" />
 </p>
 
 * Retrieve the **Instrumentation Key** generated to be used later on. Go to properties in the portal and copy the key.
