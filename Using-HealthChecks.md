@@ -2,31 +2,31 @@ ASP.NET Core 2.2 HealthChecks package is used in API of PostOffice.
 
 API project expose two endpoints (/health-ui and /health-json) to check the current application and all dependencies.
 
-By default, API will open ```/health-ui``` endpoint.
+By default, API will open ```/health-ui``` endpoint. It is used in **development** environment to helps verify all services were successfully started.
 
 <p align="center">
     <img alt="Health Checks UI" src="https://raw.githubusercontent.com/iamprovidence/PostOffice/develop/docs/images/health-checks-ui.png" />
 </p>
 
- The liveness endpoint is intended to be used as a liveness probe in Kubernetes and the hc is intended to be used as a readiness probe in Kubernetes.
-
-
+On the other hand  ```/health-json`` is used in **production** to verify all services work correctly.
+```
 {
-"Status": "Healthy",
-"Duration": "00:00:00.0140196",
-"HealthChecks": [
-{
-"Status": "Healthy",
-"ComponentName": "Redis",
-"Description": null
-},
-{
-"Status": "Healthy",
-"ComponentName": "Mongo",
-"Description": null
+	"Status": "Healthy",
+	"Duration": "00:00:00.0140196",
+	"HealthChecks": [
+		{
+			"ComponentName": "Redis",
+			"Status": "Healthy",
+			"Description": null
+		},
+		{
+		"ComponentName": "Mongo",
+		"Status": "Healthy",
+		"Description": null
+		}
+	]
 }
-]
-}
+```
 
 # Implementing health checks in ASP.NET Core services
 
