@@ -39,3 +39,4 @@
 * Alerts
 
 ## Security
+* [Security model](https://github.com/iamprovidence/PostOffice/wiki/Security-Model)
