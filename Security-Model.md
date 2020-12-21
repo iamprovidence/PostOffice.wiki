@@ -1,6 +1,6 @@
 # Threat Modeling Report
 
-The full report is [here](https://github.com/iamprovidence/PostOffice/blob/feature/security-model-images/docs/PostOffice%20threat%20model%20full%20report.html). The next text is the short one.
+The full report is [here](https://github.com/iamprovidence/PostOffice/blob/develop/docs/PostOffice%20threat%20model%20full%20report.html). The next text is the short one.
 
 Created on 20.12.2020 23:43:57
 
@@ -37,11 +37,11 @@ Created on 20.12.2020 23:43:57
 
 ## Theat Model Diagram:
 
-![Theat Model Diagram](https://github.com/iamprovidence/PostOffice/blob/feature/security-model-images/docs/images/security%20model/threat-model-diagram.png)
+![Theat Model Diagram](https://github.com/iamprovidence/PostOffice/blob/develop/docs/images/security%20model/threat-model-diagram.png)
 
 ### Interaction: AMQP
 
-![AMQP interaction](https://github.com/iamprovidence/PostOffice/blob/feature/security-model-images/docs/images/security%20model/Interaction-AMQP.png)
+![AMQP interaction](https://github.com/iamprovidence/PostOffice/blob/develop/docs/images/security%20model/Interaction-AMQP.png)
 
 #### 1. An adversary may block access to the application or API hosted on SMS sender through a denial of service attack  [State: Needs Investigation]  [Priority: High]
 
@@ -67,7 +67,7 @@ Created on 20.12.2020 23:43:57
 
 ### Interaction: HTTPS
 
-![HTTPS interaction](https://github.com/iamprovidence/PostOffice/blob/feature/security-model-images/docs/images/security%20model/Interaction-HTTPS-Angular-Api.png)
+![HTTPS interaction](https://github.com/iamprovidence/PostOffice/blob/develop/docs/images/security%20model/Interaction-HTTPS-Angular-Api.png)
 
 #### 2. An adversary may block access to the application or API hosted on PostOffice.Angular through a denial of service attack  [State: Needs Investigation]  [Priority: High] 
 
@@ -113,7 +113,7 @@ Created on 20.12.2020 23:43:57
 
 ### Interaction: HTTPS
 
-![HTTPS interaction](https://github.com/iamprovidence/PostOffice/blob/feature/security-model-images/docs/images/security%20model/Interaction-HTTPS-Browser-Angular.png)
+![HTTPS interaction](https://github.com/iamprovidence/PostOffice/blob/develop/docs/images/security%20model/Interaction-HTTPS-Browser-Angular.png)
 
 #### 4. An adversary may block access to the application or API hosted on PostOffice.Angular through a denial of service attack  [State: Needs Investigation]  [Priority: High] 
 
@@ -159,7 +159,7 @@ Created on 20.12.2020 23:43:57
 
 ### Interaction: Request
 
-![Request interaction](https://github.com/iamprovidence/PostOffice/blob/feature/security-model-images/docs/images/security%20model/Interaction-Api-Redis.png)
+![Request interaction](https://github.com/iamprovidence/PostOffice/blob/develop/docs/images/security%20model/Interaction-Api-Redis.png)
 
 #### 6. An adversary may gain unauthorized access to Azure Redis Cache account in a subscription  [State: Needs Investigation]  [Priority: High] 
 
@@ -205,7 +205,7 @@ Created on 20.12.2020 23:43:57
 
 ### Interaction: Response
 
-![Response interaction](https://github.com/iamprovidence/PostOffice/blob/feature/security-model-images/docs/images/security%20model/Interaction-Api-Redis.png)
+![Response interaction](https://github.com/iamprovidence/PostOffice/blob/develop/docs/images/security%20model/Interaction-Api-Redis.png)
 
 #### 8. An adversary may block access to the application or API hosted on PostOffice.API through a denial of service attack  [State: Needs Investigation]  [Priority: High] 
 
@@ -230,7 +230,7 @@ Created on 20.12.2020 23:43:57
 
 ### Interaction: Result
 
-![Result interaction](https://github.com/iamprovidence/PostOffice/blob/feature/security-model-images/docs/images/security%20model/Interaction-Api-MongoDB.PNG)
+![Result interaction](https://github.com/iamprovidence/PostOffice/blob/develop/docs/images/security%20model/Interaction-Api-MongoDB.PNG)
 
 #### 9. An adversary may block access to the application or API hosted on PostOffice.API through a denial of service attack  [State: Needs Investigation]  [Priority: High] 
 
@@ -255,7 +255,7 @@ Created on 20.12.2020 23:43:57
 
 ### Interaction: Save
 
-![Save interaction](https://github.com/iamprovidence/PostOffice/blob/feature/security-model-images/docs/images/security%20model/Interaction-Api-MongoDB.PNG)
+![Save interaction](https://github.com/iamprovidence/PostOffice/blob/develop/docs/images/security%20model/Interaction-Api-MongoDB.PNG)
 
 #### 10. A compromised access key may permit an adversary to have more access than intended to an MongoDB instance   [State: Needs Investigation]  [Priority: High] 
 
