@@ -40,3 +40,6 @@
 
 ## Security
 * [Security model](https://github.com/iamprovidence/PostOffice/wiki/Security-Model)
+
+## Storage
+* [Storage](https://github.com/iamprovidence/PostOffice/wiki/Storage)
