@@ -28,6 +28,7 @@
 ## DevOps
 
 * [Build pipelines](https://github.com/iamprovidence/PostOffice/wiki/Build-pipelines)
+* [GitHub notification](https://github.com/iamprovidence/PostOffice/wiki/Github-notification)
 
 ## Deployment
 
