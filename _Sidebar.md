@@ -32,7 +32,7 @@
 
 ## Deployment
 
-* Local
+* [Local](https://github.com/iamprovidence/PostOffice/wiki/Local-deployment)
 * [Azure (in progress)](https://github.com/iamprovidence/PostOffice/wiki/Azure-deployment)
 
 ## Monitoring
