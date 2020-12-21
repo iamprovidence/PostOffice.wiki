@@ -22,6 +22,9 @@
 * [Domain classes diagram](https://github.com/iamprovidence/PostOffice/wiki/Domain-classes-diagram)
 * [Code flow](https://github.com/iamprovidence/PostOffice/wiki/Code-flow)
 
+## Storage
+* [Storage](https://github.com/iamprovidence/PostOffice/wiki/Storage)
+
 ## DevOps
 
 * [Build pipelines](https://github.com/iamprovidence/PostOffice/wiki/Build-pipelines)
@@ -40,6 +43,3 @@
 
 ## Security
 * [Security model](https://github.com/iamprovidence/PostOffice/wiki/Security-Model)
-
-## Storage
-* [Storage](https://github.com/iamprovidence/PostOffice/wiki/Storage)
