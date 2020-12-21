@@ -18,6 +18,8 @@ So the **second** document has next structure:
 <p align="center"><img src="https://raw.githubusercontent.com/iamprovidence/PostOffice/develop/docs/images/domain-event-er-diagram.png"/></p>
 <br>
 
+As we can see domain events don't have clear structure and therefore it is very good to save them in NoSql database.
+
 <hr>
 
 **Integration events** are used to maintain data consistency. They are logged before sending with **InProgress** state and if the transaction will commit successfully the status will be updated to **Published**.
