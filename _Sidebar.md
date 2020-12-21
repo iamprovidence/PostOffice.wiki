@@ -37,7 +37,7 @@
 
 ## Monitoring
 
-* Logs
+* [Logs](https://github.com/iamprovidence/PostOffice/wiki/Logs)
 * [Using HealthChecks](https://github.com/iamprovidence/PostOffice/wiki/Using-HealthChecks)
 * [Application Insights](https://github.com/iamprovidence/PostOffice/wiki/Application-Insights)
 * [Alerts](https://github.com/iamprovidence/PostOffice/wiki/Alerts)
