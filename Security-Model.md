@@ -1,6 +1,6 @@
 # Threat Modeling Report
 
-The full report is [here](https://github.com/iamprovidence/PostOffice/blob/develop/docs/PostOffice%20threat%20model%20full%20report.html). The next text is the short one.
+The application threat model is [here](https://github.com/iamprovidence/PostOffice/blob/develop/docs/PostOffice%20threat%20model.tm7) and the full report is [here](https://github.com/iamprovidence/PostOffice/blob/develop/docs/PostOffice%20threat%20model%20full%20report.html). The next text is the short one.
 
 Created on 20.12.2020 23:43:57
 
