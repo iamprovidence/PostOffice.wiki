@@ -6,7 +6,7 @@ We use in our application **MongoDB** for saving data, so our project has **3 co
 <p align="center"><img src="https://raw.githubusercontent.com/iamprovidence/PostOffice/develop/docs/images/entities-er-diagram.png"/></p>
 <br>
 
-One Order can contain **many** Cargoes. Saving such data in NoSql database in one document allows to avoid making a lot of join queries for get all related data as we do in Sql database.
+One Order can contain **many** Cargoes. Saving Aggregate roots inside NoSql database in one document allows to avoid making a lot of join queries for get all related data as we do in Sql database.
 
 <hr>
 
